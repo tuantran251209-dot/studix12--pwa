@@ -1,0 +1,150 @@
+# Điểm chuẩn năm 2026 theo từng trường: khoảng thấp nhất - cao nhất, thang 30, xét điểm thi tốt nghiệp THPT.
+# Nguồn: bảng "Điểm chuẩn 200 đại học năm 2026" của VnExpress (cập nhật 9-13/8/2026) và các bài chi tiết từng trường.
+# Cột: ten;mien(Bắc/Trung/Nam);nhom;diem_thap_nhat;diem_cao_nhat;duong_dan_vnexpress;ghi_chu
+# Để thêm trường: thêm một dòng mới theo đúng cột (dùng dấu chấm cho số thập phân, không dùng dấu ; trong chữ).
+# Đã loại các trường dùng thang 100/40/1200, xét tổng hợp quy đổi riêng, khối quân đội và công an (điểm phụ thuộc giới tính, vùng).
+Đại học Bách khoa Hà Nội;Bắc;Kỹ thuật - Công nghệ;20.06;29.54;diem-chuan-dai-hoc-bach-khoa-ha-noi-hust-nam-2026-chi-tiet-nhat-5106868.html;Cao nhất: IT-E10 Khoa học dữ liệu và Trí tuệ nhân tạo 29,54, IT1 Khoa học máy tính 29,27
+Đại học Kinh tế Quốc dân;Bắc;Kinh tế - Tài chính;23.48;28.84;diem-chuan-dai-hoc-kinh-te-quoc-dan-neu-2026-chinh-xac-nhat-5106893.html;
+Trường Đại học Ngoại thương;Bắc;Kinh tế - Tài chính;23;29.7;diem-chuan-dai-hoc-ngoai-thuong-ftu-2026-chi-tiet-tat-ca-nganh-5106888.html;Điểm có thể đã quy đổi theo công thức riêng của trường
+Học viện Ngân hàng;Bắc;Kinh tế - Tài chính;20.2;26.61;diem-chuan-hoc-vien-ngan-hang-bav-nam-2026-chinh-xac-nhat-5106871.html;
+Học viện Tài chính;Bắc;Kinh tế - Tài chính;21;28.07;;
+Trường Đại học Thương mại;Bắc;Kinh tế - Tài chính;21.5;26.5;diem-chuan-dai-hoc-thuong-mai-tmu-2026-chi-tiet-nhat-5106902.html;
+Trường Đại học Tài chính - Ngân hàng Hà Nội;Bắc;Kinh tế - Tài chính;17;21.5;;
+Trường Đại học Kinh tế, ĐHQG Hà Nội;Bắc;Kinh tế - Tài chính;24.2;25.17;diem-chuan-truong-dai-hoc-kinh-te-ueb-dai-hoc-quoc-gia-ha-noi-2026-cap-nhat-nhat-5107060.html;
+Trường Đại học Kinh tế kỹ thuật công nghiệp;Bắc;Kinh tế - Tài chính;20;24.5;;
+Trường Đại học Giao thông vận tải;Bắc;Kỹ thuật - Công nghệ;17.74;26.5;diem-chuan-dai-hoc-giao-thong-van-tai-utc-chi-tiet-tung-nganh-5107016.html;
+Trường Đại học Công nghệ, ĐHQG Hà Nội;Bắc;Kỹ thuật - Công nghệ;22;27.78;diem-chuan-dai-hoc-cong-nghe-uet-dai-hoc-quoc-gia-ha-noi-nam-2026-chi-tiet-nhat-5107103.html;
+Học viện Công nghệ Bưu chính viễn thông;Bắc;Kỹ thuật - Công nghệ;20.21;26.91;diem-chuan-hoc-vien-cong-nghe-buu-chinh-vien-thong-ptit-2026-chi-tiet-tat-ca-nganh-5106875.html;
+Đại học Công nghiệp Hà Nội;Bắc;Kỹ thuật - Công nghệ;17;27.39;diem-chuan-dai-hoc-cong-nghiep-ha-noi-haui-2026-chi-tiet-nhat-5106879.html;
+Trường Đại học Thủy lợi;Bắc;Kỹ thuật - Công nghệ;19;24.64;diem-chuan-dai-hoc-thuy-loi-tu-19-den-24-64-5106971.html;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Khoa học và Công nghệ Hà Nội (USTH);Bắc;Kỹ thuật - Công nghệ;19;25.24;diem-chuan-dai-hoc-khoa-hoc-va-cong-nghe-ha-noi-usth-nam-2026-chi-tiet-kem-hoc-phi-5107124.html;
+Trường Đại học FPT;Bắc;Kỹ thuật - Công nghệ;18;21;truong-dai-hoc-fpt-bo-sung-chi-tieu-diem-chuan-tu-18-5107118.html;Điểm chuẩn đợt bổ sung chỉ tiêu
+Trường Đại học CMC;Bắc;Kỹ thuật - Công nghệ;17.03;20.18;;Số liệu xét điểm thi tốt nghiệp THPT thang 30
+Trường Đại học Mỏ - Địa chất;Bắc;Kỹ thuật - Công nghệ;15.5;24.75;;
+Trường Đại học Điện lực;Bắc;Kỹ thuật - Công nghệ;16;24.6;;
+Trường Đại học Hàng hải Việt Nam;Bắc;Kỹ thuật - Công nghệ;18;24.75;;
+Trường Đại học Sư phạm Kỹ thuật Hưng Yên;Bắc;Kỹ thuật - Công nghệ;16;26.5;;
+Trường Đại học Công nghiệp Việt Trì;Bắc;Kỹ thuật - Công nghệ;15;15;;
+Trường Đại học Công nghiệp Quảng Ninh;Bắc;Kỹ thuật - Công nghệ;15;15;;
+Trường Đại học Xây dựng Hà Nội;Bắc;Kiến trúc - Xây dựng;16;28;diem-chuan-dai-hoc-xay-dung-ha-noi-huce-2026-moi-nhat-5107003.html;
+Trường Đại học Kiến trúc Hà Nội;Bắc;Kiến trúc - Xây dựng;17;23.47;diem-chuan-dai-hoc-kien-truc-ha-noi-tu-17-tro-len-5107084.html;Thang 30, ngành có vẽ mỹ thuật tính theo công thức riêng
+Trường Đại học Khoa học Tự nhiên, ĐHQG Hà Nội;Bắc;Đa ngành;22;26.35;diem-chuan-dai-hoc-khoa-hoc-tu-nhien-ha-noi-hus-2026-kem-hoc-phi-moi-nhat-5107057.html;
+Trường Đại học Khoa học xã hội và Nhân văn, ĐHQG Hà Nội;Bắc;Xã hội - Báo chí;19;25.5;diem-chuan-dai-hoc-khoa-hoc-xa-hoi-va-nhan-van-dai-hoc-quoc-gia-ha-noi-2026-chinh-xac-nhat-5106882.html;
+Trường Đại học Việt Nhật, ĐHQG Hà Nội;Bắc;Đa ngành;20;21.25;diem-chuan-dai-hoc-viet-nhat-vju-2026-moi-nhat-5107041.html;
+Trường Quốc tế, ĐHQG Hà Nội;Bắc;Đa ngành;19;21.25;diem-chuan-tat-ca-truong-thuoc-dai-hoc-quoc-gia-ha-noi-vnu-2026-kem-hoc-phi-cap-nhat-nhat-5106999.html;
+Trường Khoa học liên ngành và Nghệ thuật, ĐHQG Hà Nội;Bắc;Đa ngành;20.01;24.5;diem-chuan-tat-ca-truong-thuoc-dai-hoc-quoc-gia-ha-noi-vnu-2026-kem-hoc-phi-cap-nhat-nhat-5106999.html;
+Trường Quản trị và Kinh doanh, ĐHQG Hà Nội;Bắc;Kinh tế - Tài chính;19;20.75;diem-chuan-tat-ca-truong-thuoc-dai-hoc-quoc-gia-ha-noi-vnu-2026-kem-hoc-phi-cap-nhat-nhat-5106999.html;
+Trường Đại học Giáo dục, ĐHQG Hà Nội;Bắc;Sư phạm;19.5;27.55;diem-chuan-dai-hoc-giao-duc-ued-moi-nhat-5107077.html;
+Đại học Sư phạm Hà Nội;Bắc;Sư phạm;19;29;diem-chuan-dai-hoc-su-pham-ha-noi-hnue-2026-chi-tiet-tat-ca-nganh-5106909.html;
+Trường Đại học Sư phạm Hà Nội 2;Bắc;Sư phạm;15.6;27.51;diem-chuan-dai-hoc-su-pham-ha-noi-2-nam-2026-chi-tiet-tat-ca-nganh-5107053.html;
+Trường Đại học Thủ đô Hà Nội;Bắc;Sư phạm;17.75;27.25;;
+Học viện Quản lý giáo dục;Bắc;Sư phạm;16;24;;
+Trường Đại học Y Hà Nội;Bắc;Y - Dược;17.75;28.5;diem-chuan-dai-hoc-y-ha-noi-hmu-2026-chinh-xac-nhat-5106903.html;Y khoa là ngành dẫn đầu về điểm chuẩn
+Trường Đại học Dược Hà Nội;Bắc;Y - Dược;21.35;23.5;diem-chuan-dai-hoc-duoc-ha-noi-2026-o-4-nganh-kem-hoc-phi-chi-tiet-5107088.html;Ngành Dược học có điểm cao nhất trong 4 ngành của trường
+Trường Đại học Y Dược, ĐHQG Hà Nội;Bắc;Y - Dược;22.51;27.43;diem-chuan-truong-dai-hoc-y-duoc-dai-hoc-quoc-gia-ha-noi-tu-22-51-den-27-43-5107074.html;
+Trường Đại học Y tế công cộng;Bắc;Y - Dược;18.8;22.9;diem-chuan-dai-hoc-y-te-cong-cong-2026-kem-hoc-phi-chi-tiet-nhat-5106907.html;
+Học viện Y Dược học cổ truyền Việt Nam;Bắc;Y - Dược;22;24.5;diem-chuan-hoc-vien-y-duoc-hoc-co-truyen-viet-nam-2026-kem-hoc-phi-chi-tiet-nhat-5107097.html;
+Trường Đại học Y Dược Thái Bình;Bắc;Y - Dược;18;25.1;diem-chuan-dai-hoc-y-duoc-thai-binh-2026-cap-nhat-nhat-5107093.html;
+Trường Đại học Y Dược Hải Phòng;Bắc;Y - Dược;18;25.1;;
+Trường Đại học Kỹ thuật Y tế Hải Dương;Bắc;Y - Dược;22.5;25;;
+Trường Đại học Y Dược, Đại học Thái Nguyên;Bắc;Y - Dược;19.75;26.8;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Đại học Ngoại ngữ, ĐHQG Hà Nội;Bắc;Ngoại ngữ;21.05;28.12;diem-chuan-dai-hoc-ngoai-ngu-ulis-2026-o-tat-ca-nganh-kem-hoc-phi-chi-tiet-nhat-5106975.html;
+Trường Đại học Ngoại ngữ, Đại học Thái Nguyên;Bắc;Ngoại ngữ;16;25.6;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Học viện Ngoại giao;Bắc;Xã hội - Báo chí;23.75;27.75;diem-chuan-hoc-vien-ngoai-giao-dav-2026-chi-tiet-cac-nganh-kem-hoc-phi-5106864.html;
+Học viện Báo chí và Tuyên truyền;Bắc;Xã hội - Báo chí;22.76;27.23;diem-chuan-hoc-vien-bao-chi-va-tuyen-truyen-ajc-2026-chi-tiet-nhat-kem-hoc-phi-5106910.html;Số liệu thang 30
+Học viện Phụ nữ Việt Nam;Bắc;Xã hội - Báo chí;17.35;26.1;diem-chuan-hoc-vien-phu-nu-viet-nam-2026-moi-nhat-5107027.html;
+Học viện Thanh thiếu niên Việt Nam;Bắc;Xã hội - Báo chí;17;22;;
+Trường Đại học Công đoàn;Bắc;Xã hội - Báo chí;15.09;22.78;;
+Trường Đại học Văn hóa Hà Nội;Bắc;Nghệ thuật - Văn hóa;20.25;27.09;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Luật Hà Nội;Bắc;Luật - Hành chính;20;25.95;diem-chuan-dai-hoc-luat-ha-noi-hlu-2026-kem-hoc-phi-chi-tiet-nhat-5107090.html;
+Trường Đại học Kiểm sát;Bắc;Luật - Hành chính;21.5;26.32;;
+Học viện Hành chính và Quản trị công;Bắc;Luật - Hành chính;15.5;24.1;;
+Học viện Nông nghiệp Việt Nam;Bắc;Nông - Lâm - Môi trường;16;24.41;diem-chuan-hoc-vien-nong-nghiep-viet-nam-vnua-2026-moi-nhat-5106987.html;
+Trường Đại học Tài nguyên và Môi trường Hà Nội;Bắc;Nông - Lâm - Môi trường;15;25;;
+Trường Đại học Nông lâm Bắc Giang;Bắc;Nông - Lâm - Môi trường;15;21;;
+Trường Đại học Phenikaa;Bắc;Đa ngành;18;27;diem-chuan-dai-hoc-phenikaa-2026-chi-tiet-nhat-5107025.html;
+Trường Đại học Thăng Long;Bắc;Đa ngành;16;23.31;diem-chuan-dai-hoc-thang-long-tlu-2026-chi-tiet-5106950.html;
+Trường Đại học Mở Hà Nội;Bắc;Đa ngành;17.34;24.26;dai-hoc-mo-ha-noi-cong-bo-diem-chuan-5107096.html;Ngành Ngôn ngữ Trung Quốc cao nhất
+Trường Đại học Đại Nam;Bắc;Đa ngành;15;22;diem-chuan-dai-hoc-dai-nam-2026-chi-tiet-nhat-5107035.html;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Phương Đông;Bắc;Đa ngành;15;20;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Hòa Bình;Bắc;Đa ngành;15;22;;
+Trường Đại học Nguyễn Trãi;Bắc;Đa ngành;15;15;;
+Trường Đại học Hùng Vương (Phú Thọ);Bắc;Đa ngành;18;26.5;;
+Trường Đại học Sao Đỏ;Bắc;Đa ngành;15;26.18;;
+Trường Đại học Hải Phòng;Bắc;Đa ngành;17;25.75;;
+Trường Đại học Hoa Lư;Bắc;Đa ngành;16;25.88;;
+Trường Đại học Tân Trào;Bắc;Đa ngành;15;27.34;;
+Trường Đại học Hạ Long;Bắc;Đa ngành;15;25.3;;
+Trường Đại học Thành Đô;Bắc;Đa ngành;16;20;;
+Trường Đại học Sư phạm, Đại học Thái Nguyên;Bắc;Sư phạm;17.35;27.13;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Đại học Khoa học, Đại học Thái Nguyên;Bắc;Đa ngành;17;22.5;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Đại học Kỹ thuật Công nghiệp, Đại học Thái Nguyên;Bắc;Kỹ thuật - Công nghệ;16;23.76;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Đại học Công nghệ Thông tin và Truyền thông, Đại học Thái Nguyên;Bắc;Kỹ thuật - Công nghệ;18;23;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Đại học Kinh tế và Quản trị Kinh doanh, Đại học Thái Nguyên;Bắc;Kinh tế - Tài chính;17;19.5;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Nông lâm, Đại học Thái Nguyên;Bắc;Nông - Lâm - Môi trường;16;16;diem-chuan-cac-truong-cua-dai-hoc-thai-nguyen-tnu-2026-chi-tiet-nhat-5106953.html;
+Trường Đại học Vinh;Trung;Đa ngành;16;26.5;diem-chuan-dai-hoc-vinh-2026-chi-tiet-nhat-o-tat-ca-nganh-5106955.html;Cao nhất: Sư phạm Toán học (chương trình tài năng) 26,5. Thấp nhất 16: Thú y, Quản lý đất đai, Quản lý tài nguyên và môi trường
+Trường Đại học Hồng Đức;Trung;Đa ngành;15;27.92;;
+Trường Đại học Quảng Bình;Trung;Đa ngành;15;24.2;;
+Trường Đại học Bách khoa, Đại học Đà Nẵng;Trung;Kỹ thuật - Công nghệ;18.35;27.1;diem-chuan-dai-hoc-bach-khoa-da-nang-2026-chi-tiet-nhat-5106992.html;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Kinh tế, Đại học Đà Nẵng;Trung;Kinh tế - Tài chính;19;26;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;
+Trường Đại học Sư phạm Kỹ thuật, Đại học Đà Nẵng;Trung;Kỹ thuật - Công nghệ;18.17;23.91;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;
+Trường Đại học Sư phạm, Đại học Đà Nẵng;Trung;Sư phạm;17.3;26.93;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;
+Trường Y Dược, Đại học Đà Nẵng;Trung;Y - Dược;18.75;24.44;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;
+Trường Đại học Ngoại ngữ, Đại học Đà Nẵng;Trung;Ngoại ngữ;17.34;26.15;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;
+Trường Đại học Công nghệ thông tin và Truyền thông Việt - Hàn, Đại học Đà Nẵng;Trung;Kỹ thuật - Công nghệ;20;24;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;Số liệu xét điểm thi tốt nghiệp
+Phân hiệu Kon Tum, Đại học Đà Nẵng;Trung;Đa ngành;15;25.06;diem-chuan-2026-cua-tat-ca-truong-dai-hoc-thuoc-dai-hoc-da-nang-chi-tiet-5107001.html;
+Trường Đại học Kiến trúc Đà Nẵng;Trung;Kiến trúc - Xây dựng;16.5;18;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Khoa học, Đại học Huế;Trung;Đa ngành;18.19;24.36;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Trường Đại học Luật, Đại học Huế;Trung;Luật - Hành chính;21.75;21.75;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Trường Đại học Ngoại ngữ, Đại học Huế;Trung;Ngoại ngữ;18;28.26;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Trường Đại học Nông Lâm, Đại học Huế;Trung;Nông - Lâm - Môi trường;18;21.75;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Trường Du lịch, Đại học Huế;Trung;Xã hội - Báo chí;18;23.46;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Khoa Kỹ thuật công nghệ, Đại học Huế;Trung;Kỹ thuật - Công nghệ;18.56;24.81;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Khoa Quốc tế, Đại học Huế;Trung;Đa ngành;19.12;24.81;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Phân hiệu Đại học Huế ở Quảng Trị;Trung;Đa ngành;18;22.12;diem-chuan-cac-truong-dai-hoc-hue-hu-2026-chi-tiet-nhat-5106954.html;
+Trường Đại học Đà Lạt;Trung;Đa ngành;16.5;24.8;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Quy Nhơn;Trung;Đa ngành;15;25.5;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Khánh Hòa;Trung;Đa ngành;15;24.73;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Thái Bình Dương;Trung;Đa ngành;15;20;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Y Dược Buôn Ma Thuột;Trung;Y - Dược;18;22;;
+Đại học Cần Thơ;Nam;Đa ngành;15;28.12;diem-chuan-dai-hoc-can-tho-ctu-2026-kem-hoc-phi-chinh-xac-nhat-5106956.html;
+Trường Đại học Sư phạm TP HCM;Nam;Sư phạm;18;29.83;diem-chuan-dai-hoc-su-pham-tp-hcm-hcmue-2026-day-du-nhat-5107424.html;
+Trường Đại học Sài Gòn;Nam;Đa ngành;17.01;28.89;diem-chuan-dai-hoc-sai-gon-sgu-2026-day-du-nhat-kem-chi-tiet-hoc-phi-5107398.html;
+Trường Đại học Khoa học Tự nhiên, ĐHQG TP HCM;Nam;Đa ngành;21.5;29.32;diem-chuan-dai-hoc-khoa-hoc-tu-nhien-tp-hcm-hcmus-2026-chinh-xac-nhat-5107196.html;
+Trường Đại học Y Dược TP HCM;Nam;Y - Dược;17.25;27.95;diem-chuan-dai-hoc-y-duoc-tp-hcm-ump-2026-tat-ca-nganh-kem-hoc-phi-5107328.html;
+Trường Đại học Y khoa Phạm Ngọc Thạch;Nam;Y - Dược;19;25.8;cap-nhat-diem-chuan-dai-hoc-y-khoa-pham-ngoc-thach-2026-chi-tiet-nhat-kem-hoc-phi-5107092.html;
+Trường Đại học Y Dược Cần Thơ;Nam;Y - Dược;19.6;25.3;chi-tiet-diem-chuan-dai-hoc-y-duoc-can-tho-2026-5108447.html;
+Trường Đại học Công nghệ Kỹ thuật TP HCM;Nam;Kỹ thuật - Công nghệ;18;26.83;diem-chuan-dai-hoc-cong-nghe-ky-thuat-tp-hcm-hcmute-nam-2026-chinh-xac-nhat-5106988.html;
+Trường Đại học Công nghiệp TP HCM;Nam;Kỹ thuật - Công nghệ;17;26;diem-chuan-dai-hoc-cong-nghiep-tp-hcm-iuh-2026-day-du-nhat-5107000.html;
+Trường Đại học Công thương TP HCM;Nam;Kỹ thuật - Công nghệ;16;23;4-loai-diem-chuan-cua-dai-hoc-cong-thuong-tp-hcm-5107119.html;Số liệu xét điểm thi tốt nghiệp
+Học viện Hàng không Việt Nam;Nam;Kỹ thuật - Công nghệ;18;27.5;diem-chuan-hoc-vien-hang-khong-viet-nam-vaa-nam-2026-kem-hoc-phi-chi-tiet-nhat-5107104.html;
+Trường Đại học Việt Đức;Nam;Kỹ thuật - Công nghệ;18;26.01;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Dầu khí Việt Nam;Nam;Kỹ thuật - Công nghệ;22.5;22.5;;
+Trường Đại học Kỹ thuật Công nghệ Cần Thơ;Nam;Kỹ thuật - Công nghệ;15.11;23.05;;
+Trường Đại học Kinh tế - Tài chính TP HCM (UEF);Nam;Kinh tế - Tài chính;15;20;diem-chuan-dai-hoc-kinh-te-tai-chinh-tp-hcm-uef-2026-chi-tiet-nhat-5107049.html;
+Trường Đại học Ngân hàng TP HCM;Nam;Kinh tế - Tài chính;16;24.53;;
+Trường Đại học Kinh tế - Kỹ thuật Bình Dương;Nam;Kinh tế - Tài chính;15;20;;
+Trường Đại học Luật TP HCM;Nam;Luật - Hành chính;16;21.25;diem-chuan-dai-hoc-luat-tp-hcm-ulaw-2026-chi-tiet-nhat-5107379.html;
+Trường Đại học Nông Lâm TP HCM;Nam;Nông - Lâm - Môi trường;19;24.85;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Tài nguyên và Môi trường TP HCM;Nam;Nông - Lâm - Môi trường;15;21;;
+Trường Đại học Công nghệ TP HCM (HUTECH);Nam;Đa ngành;15;22;cap-nhat-diem-chuan-dai-hoc-cong-nghe-tp-hcm-hutech-2026-nhanh-nhat-5107045.html;
+Trường Đại học Thủ Dầu Một;Nam;Đa ngành;15;25.89;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Mở TP HCM;Nam;Đa ngành;15.75;25.5;;
+Trường Đại học Đồng Nai;Nam;Đa ngành;20.3;26.04;;
+Trường Đại học Đồng Tháp;Nam;Sư phạm;15;25.65;;
+Trường Đại học Kiên Giang;Nam;Đa ngành;15;28.55;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Bạc Liêu;Nam;Đa ngành;15;24.66;;
+Trường Đại học Nam Cần Thơ;Nam;Đa ngành;15;22;;
+Trường Đại học Cửu Long;Nam;Đa ngành;15;22;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Công nghệ Đồng Nai;Nam;Đa ngành;15;15;;
+Trường Đại học Quốc tế Sài Gòn;Nam;Đa ngành;15;20;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Hoa Sen;Nam;Đa ngành;15;20;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Gia Định;Nam;Đa ngành;15;22;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Nguyễn Tất Thành;Nam;Đa ngành;15;22;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Hùng Vương TP HCM;Nam;Đa ngành;15;20;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Lạc Hồng;Nam;Đa ngành;15;20;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Quốc tế Hồng Bàng;Nam;Đa ngành;15;22;;Số liệu xét điểm thi tốt nghiệp
+Trường Đại học Quốc tế Miền Đông;Nam;Đa ngành;18;21;;
+Trường Đại học Ngoại ngữ - Tin học TP HCM;Nam;Ngoại ngữ;15;20;;
+Trường Đại học Tân Tạo;Nam;Đa ngành;15;22;;
+Trường Đại học Văn hóa TP HCM;Nam;Nghệ thuật - Văn hóa;20.3;24.4;;Số liệu xét điểm thi tốt nghiệp

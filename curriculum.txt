@@ -1,0 +1,116 @@
+# Mục lục ôn tập lớp 12 theo sách giáo khoa bộ "Kết nối tri thức với cuộc sống".
+# Cột: Môn;Chương hoặc chủ đề;Bài hoặc nội dung ôn
+# Có thể thêm dòng mới ngay trong tệp này, hoặc thêm trực tiếp trong ứng dụng (mục "Thêm bài/chủ đề của bạn").
+Toán;Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số;Bài 1. Tính đơn điệu và cực trị của hàm số
+Toán;Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số;Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số
+Toán;Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số;Bài 3. Đường tiệm cận của đồ thị hàm số
+Toán;Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số;Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số
+Toán;Chương I. Ứng dụng đạo hàm để khảo sát và vẽ đồ thị hàm số;Bài 5. Ứng dụng đạo hàm để giải quyết một số vấn đề thực tiễn
+Toán;Chương II. Vectơ và hệ trục tọa độ trong không gian;Bài 6. Vectơ trong không gian
+Toán;Chương II. Vectơ và hệ trục tọa độ trong không gian;Bài 7. Hệ trục tọa độ trong không gian
+Toán;Chương II. Vectơ và hệ trục tọa độ trong không gian;Bài 8. Biểu thức tọa độ của các phép toán vectơ
+Toán;Chương III. Các số đặc trưng của mẫu số liệu ghép nhóm;Bài 9. Khoảng biến thiên và khoảng tứ phân vị
+Toán;Chương III. Các số đặc trưng của mẫu số liệu ghép nhóm;Bài 10. Phương sai và độ lệch chuẩn
+Toán;Chương IV. Nguyên hàm và tích phân;Bài 11. Nguyên hàm
+Toán;Chương IV. Nguyên hàm và tích phân;Bài 12. Tích phân
+Toán;Chương IV. Nguyên hàm và tích phân;Bài 13. Ứng dụng hình học của tích phân
+Toán;Chương V. Phương pháp tọa độ trong không gian;Bài 14. Phương trình mặt phẳng
+Toán;Chương V. Phương pháp tọa độ trong không gian;Bài 15. Phương trình đường thẳng trong không gian
+Toán;Chương V. Phương pháp tọa độ trong không gian;Bài 16. Công thức tính góc trong không gian
+Toán;Chương V. Phương pháp tọa độ trong không gian;Bài 17. Phương trình mặt cầu
+Toán;Chương VI. Xác suất có điều kiện;Bài 18. Xác suất có điều kiện
+Toán;Chương VI. Xác suất có điều kiện;Bài 19. Công thức xác suất toàn phần và công thức Bayes
+Ngữ văn;Đọc hiểu;Đọc hiểu văn bản văn học (thơ, truyện)
+Ngữ văn;Đọc hiểu;Đọc hiểu văn bản nghị luận
+Ngữ văn;Đọc hiểu;Đọc hiểu văn bản thông tin
+Ngữ văn;Nghị luận xã hội (đoạn văn khoảng 200 chữ);Nghị luận về một tư tưởng, đạo lí
+Ngữ văn;Nghị luận xã hội (đoạn văn khoảng 200 chữ);Nghị luận về một hiện tượng đời sống
+Ngữ văn;Nghị luận văn học (bài văn khoảng 600 chữ);Nghị luận về một bài thơ, đoạn thơ
+Ngữ văn;Nghị luận văn học (bài văn khoảng 600 chữ);Nghị luận về một tác phẩm truyện, đoạn trích
+Ngữ văn;Nghị luận văn học (bài văn khoảng 600 chữ);Nghị luận về một ý kiến bàn về văn học
+Ngữ văn;Tiếng Việt và kĩ năng làm bài;Biện pháp tu từ, phép liên kết, lỗi diễn đạt
+Ngữ văn;Tiếng Việt và kĩ năng làm bài;Lập dàn ý, dựng đoạn, quản lí thời gian làm bài
+Vật lý;Chương 1. Vật lí nhiệt;Sự chuyển thể của các chất
+Vật lý;Chương 1. Vật lí nhiệt;Nội năng và định luật 1 của nhiệt động lực học
+Vật lý;Chương 1. Vật lí nhiệt;Nhiệt độ và thang nhiệt độ
+Vật lý;Chương 1. Vật lí nhiệt;Nhiệt dung riêng, nhiệt nóng chảy riêng, nhiệt hóa hơi riêng
+Vật lý;Chương 2. Khí lí tưởng;Định luật Boyle, định luật Charles
+Vật lý;Chương 2. Khí lí tưởng;Phương trình trạng thái của khí lí tưởng
+Vật lý;Chương 2. Khí lí tưởng;Mô hình động học phân tử chất khí
+Vật lý;Chương 3. Từ trường;Từ trường, đường sức từ
+Vật lý;Chương 3. Từ trường;Lực từ và cảm ứng từ
+Vật lý;Chương 3. Từ trường;Hiện tượng cảm ứng điện từ
+Vật lý;Chương 3. Từ trường;Dòng điện xoay chiều
+Vật lý;Chương 4. Vật lí hạt nhân và phóng xạ;Cấu trúc hạt nhân, năng lượng liên kết
+Vật lý;Chương 4. Vật lí hạt nhân và phóng xạ;Phóng xạ và định luật phóng xạ
+Vật lý;Chương 4. Vật lí hạt nhân và phóng xạ;Phản ứng hạt nhân (phân hạch, nhiệt hạch)
+Hóa học;Chương 1. Ester - Lipid;Ester và lipid
+Hóa học;Chương 1. Ester - Lipid;Xà phòng và chất giặt rửa
+Hóa học;Chương 2. Carbohydrate;Glucose và fructose
+Hóa học;Chương 2. Carbohydrate;Saccharose và maltose
+Hóa học;Chương 2. Carbohydrate;Tinh bột và cellulose
+Hóa học;Chương 3. Hợp chất chứa nitrogen;Amine
+Hóa học;Chương 3. Hợp chất chứa nitrogen;Amino acid và peptide
+Hóa học;Chương 3. Hợp chất chứa nitrogen;Protein và enzyme
+Hóa học;Chương 4. Polymer;Đại cương về polymer
+Hóa học;Chương 4. Polymer;Vật liệu polymer
+Hóa học;Chương 5. Pin điện và điện phân;Thế điện cực và nguồn điện hóa học
+Hóa học;Chương 5. Pin điện và điện phân;Điện phân
+Hóa học;Chương 6. Đại cương về kim loại;Tính chất của kim loại và dãy điện hóa
+Hóa học;Chương 6. Đại cương về kim loại;Sự ăn mòn kim loại, tách và tái chế kim loại
+Hóa học;Chương 7. Nguyên tố nhóm IA và IIA;Kim loại kiềm, kiềm thổ và nước cứng
+Hóa học;Chương 8. Kim loại chuyển tiếp và phức chất;Kim loại chuyển tiếp dãy thứ nhất
+Hóa học;Chương 8. Kim loại chuyển tiếp và phức chất;Sự hình thành phức chất
+Sinh học;Di truyền phân tử;Gene và cơ chế truyền thông tin di truyền
+Sinh học;Di truyền phân tử;Điều hòa biểu hiện gene
+Sinh học;Di truyền phân tử;Hệ gene và đột biến gene
+Sinh học;Di truyền phân tử;Công nghệ gene
+Sinh học;Di truyền nhiễm sắc thể;Nhiễm sắc thể và đột biến nhiễm sắc thể
+Sinh học;Di truyền nhiễm sắc thể;Quy luật Mendel, tương tác gene
+Sinh học;Di truyền nhiễm sắc thể;Liên kết gene, hoán vị gene, di truyền giới tính
+Sinh học;Di truyền quần thể và di truyền người;Di truyền học quần thể
+Sinh học;Di truyền quần thể và di truyền người;Di truyền học người, ứng dụng di truyền
+Sinh học;Tiến hóa;Bằng chứng và học thuyết tiến hóa
+Sinh học;Tiến hóa;Sự phát sinh và phát triển của sự sống
+Sinh học;Sinh thái học;Môi trường và các nhân tố sinh thái
+Sinh học;Sinh thái học;Quần thể sinh vật
+Sinh học;Sinh thái học;Quần xã sinh vật
+Sinh học;Sinh thái học;Hệ sinh thái, sinh quyển và bảo vệ môi trường
+Lịch sử;Thế giới trong và sau Chiến tranh lạnh;Liên hợp quốc
+Lịch sử;Thế giới trong và sau Chiến tranh lạnh;Trật tự thế giới trong Chiến tranh lạnh và sau Chiến tranh lạnh
+Lịch sử;ASEAN;Cộng đồng ASEAN: từ ý tưởng đến hiện thực
+Lịch sử;Chiến tranh giải phóng dân tộc ở Việt Nam thế kỉ XX;Cách mạng tháng Tám năm 1945 và kháng chiến chống Pháp
+Lịch sử;Chiến tranh giải phóng dân tộc ở Việt Nam thế kỉ XX;Kháng chiến chống Mỹ, cứu nước (1954-1975)
+Lịch sử;Đổi mới và hội nhập quốc tế;Công cuộc Đổi mới ở Việt Nam từ năm 1986
+Lịch sử;Đổi mới và hội nhập quốc tế;Hội nhập quốc tế của Việt Nam
+Lịch sử;Hồ Chí Minh;Hồ Chí Minh trong lịch sử Việt Nam
+Địa lí;Vị trí địa lí và thiên nhiên;Vị trí địa lí và phạm vi lãnh thổ
+Địa lí;Vị trí địa lí và thiên nhiên;Thiên nhiên nhiệt đới ẩm gió mùa (địa hình, khí hậu, thủy văn, đất, sinh vật)
+Địa lí;Vị trí địa lí và thiên nhiên;Thiên nhiên phân hóa đa dạng, sử dụng và bảo vệ tài nguyên
+Địa lí;Dân cư;Dân số, lao động và việc làm
+Địa lí;Dân cư;Đô thị hóa
+Địa lí;Các ngành kinh tế;Nông nghiệp, lâm nghiệp, thủy sản
+Địa lí;Các ngành kinh tế;Công nghiệp
+Địa lí;Các ngành kinh tế;Dịch vụ (giao thông, thương mại, du lịch)
+Địa lí;Các vùng kinh tế;Trung du và miền núi Bắc Bộ, Đồng bằng sông Hồng
+Địa lí;Các vùng kinh tế;Bắc Trung Bộ, Duyên hải Nam Trung Bộ, Tây Nguyên
+Địa lí;Các vùng kinh tế;Đông Nam Bộ, Đồng bằng sông Cửu Long
+Địa lí;Các vùng kinh tế;Phát triển kinh tế và bảo vệ chủ quyền biển đảo
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 1. Life Stories We Admire
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 2. A Multicultural World
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 3. Green Living
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 4. Urbanisation
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 5. The World of Work
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 6. Artificial Intelligence
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 7. The World of Mass Media
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 8. Wildlife Conservation
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 9. Career Paths
+Ngoại ngữ;Tiếng Anh 12 (Global Success);Unit 10. Lifelong Learning
+Ngoại ngữ;Kĩ năng làm bài;Ngữ pháp trọng tâm (thì, câu điều kiện, mệnh đề quan hệ, câu bị động)
+Ngoại ngữ;Kĩ năng làm bài;Từ vựng, cụm từ cố định, giao tiếp
+Ngoại ngữ;Kĩ năng làm bài;Đọc hiểu và điền từ vào đoạn văn
+Tin học;Chủ đề 1;Máy tính và xã hội tri thức
+Tin học;Chủ đề 2;Mạng máy tính và Internet
+Tin học;Chủ đề 3;Đạo đức, pháp luật và văn hóa trong môi trường số
+Tin học;Chủ đề 4;Giải quyết vấn đề với sự trợ giúp của máy tính
+Tin học;Chủ đề 5;Hướng nghiệp với tin học
